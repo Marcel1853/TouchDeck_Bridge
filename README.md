@@ -15,6 +15,14 @@ pause, speed up, save or queue research.
   (simplified) are AI translations – corrections are welcome.
 - **Linux: tested. Windows: not tested yet** – feedback is welcome.
 
+![TouchDeck page “Factorio”: status, research, speed, pause, save, power and evolution graphs](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/01-touchdeck-factorio.jpg)
+
+| Power | Production | Research |
+| --- | --- | --- |
+| ![Power by source and by building](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/02-touchdeck-strom.jpg) | ![8 production slots with graphs](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/03-touchdeck-produktion.jpg) | ![Research with suggestions](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/04-touchdeck-forschung.jpg) |
+
+*The ready-made pages are labelled in German; screenshots from my own game.*
+
 ## What you need
 
 1. **TouchDeck** on your PC – download: [github.com/Marcel1853/touchdeck/releases](https://github.com/Marcel1853/touchdeck/releases)
@@ -57,6 +65,16 @@ recommends) – per planet: trains idle and on the way, deliveries, stations, ne
 text and requests without a train. In the UTL **station window** there is a section **“TouchDeck”**:
 tick “Show on the TouchDeck” and pick a slot 1–8 to see that station on the TouchDeck page
 “UTLogistics › Stations”. The UTL **manager** gets a tab **“TouchDeck”** with all pinned stations.
+
+![TouchDeck page “UTLogistics”: trains idle and on the way, goods per hour, deliveries, alerts](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-1-touchdeck-uebersicht.jpg)
+
+| Pinned stations | Networks |
+| --- | --- |
+| ![Pinned stations with trains here and on the way](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-2-touchdeck-stationen.jpg) | ![Networks with idle and moving trains](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-3-touchdeck-netze.jpg) |
+
+| Station window: section “TouchDeck” | UTL manager: tab “TouchDeck” |
+| --- | --- |
+| ![UTL station window with the section TouchDeck](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-4-stationsfenster.jpg) | ![UTL manager with the tab TouchDeck](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-5-manager-reiter.jpg) |
 
 ## Good to know
 

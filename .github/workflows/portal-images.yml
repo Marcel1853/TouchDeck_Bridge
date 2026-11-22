@@ -1,5 +1,6 @@
 # Bilder der Mod-Seite erneuern (nur von Hand starten).
-# Lädt Bilder aus dem GitHub-Wiki dieses Repositorys, lädt sie auf das Mod-Portal hoch und setzt
+# Nimmt Bilder aus docs/screenshots/ in diesem Repository (kommen nicht ins Mod-Zip), lädt sie auf das
+# Mod-Portal hoch und setzt
 # die Reihenfolge: zuerst die Bilder aus „keep“ (vorhandene Bild-IDs), dann die neuen.
 # Nicht genannte Bilder verschwinden von der Mod-Seite.
 # Braucht das Secret FACTORIO_MOD_PORTAL_TOKEN mit dem Recht „ModPortal: Edit Mods“.
@@ -13,7 +14,7 @@ on:
         required: false
         default: ""
       images:
-        description: "Neue Bilder als Pfade im Wiki unter images/ (Komma-getrennt), z. B. shots/en/admin-fenster.jpg"
+        description: "Neue Bilder aus docs/screenshots/ (Komma-getrennt), z. B. 01-touchdeck-factorio.jpg,02-touchdeck-strom.jpg"
         required: true
 
 jobs:
@@ -25,7 +26,7 @@ jobs:
           TOKEN: ${{ secrets.FACTORIO_MOD_PORTAL_TOKEN }}
           KEEP: ${{ inputs.keep }}
           IMAGES: ${{ inputs.images }}
-          WIKI_RAW: https://raw.githubusercontent.com/wiki/${{ github.repository }}/images
+          RAW: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/docs/screenshots
           API: https://mods.factorio.com/api/v2/mods
         run: |
           set -euo pipefail
@@ -33,7 +34,7 @@ jobs:
           echo "Mod: $MOD"
           ids="$KEEP"
           for name in ${IMAGES//,/ }; do
-            curl -fsSL -o bild "$WIKI_RAW/$name"
+            curl -fsSL -o bild "$RAW/$name"
             add=$(curl -sS -X POST -H "Authorization: Bearer $TOKEN" -F "mod=$MOD" "$API/images/add")
             url=$(echo "$add" | jq -r '.upload_url // empty')
             if [ -z "$url" ]; then echo "images/add: $(echo "$add" | jq -c '{error, message}')"; exit 1; fi

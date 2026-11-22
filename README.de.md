@@ -15,6 +15,14 @@ Buttons, und Buttons pausieren, beschleunigen, speichern oder reihen Forschung e
   Russisch und Chinesisch (vereinfacht) sind KI-Übersetzungen – Korrekturen sind willkommen.
 - **Linux: getestet. Windows: noch nicht getestet** – Rückmeldungen sind willkommen.
 
+![TouchDeck-Seite „Factorio“: Status, Forschung, Tempo, Pause, Speichern, Strom- und Evolutions-Graph](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/01-touchdeck-factorio.jpg)
+
+| Strom | Produktion | Forschung |
+| --- | --- | --- |
+| ![Strom nach Quelle und nach Gebäude](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/02-touchdeck-strom.jpg) | ![8 Produktions-Plätze mit Graphen](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/03-touchdeck-produktion.jpg) | ![Forschung mit Vorschlägen](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/04-touchdeck-forschung.jpg) |
+
+*Bilder aus meinem eigenen Spiel.*
+
 ## Was du brauchst
 
 1. **TouchDeck** auf dem PC – Download: [github.com/Marcel1853/touchdeck/releases](https://github.com/Marcel1853/touchdeck/releases)
@@ -58,6 +66,16 @@ Volltext und Anfragen ohne Zug. Im UTL-**Stationsfenster** gibt es den Abschnitt
 „Auf dem TouchDeck zeigen“ anhaken und einen Platz 1–8 wählen, dann erscheint die Station auf der
 TouchDeck-Seite „UTLogistics › Stationen“. Der UTL-**Manager** bekommt den Reiter **„TouchDeck“** mit
 allen angehefteten Stationen.
+
+![TouchDeck-Seite „UTLogistics“: freie und fahrende Züge, Waren pro Stunde, Lieferungen, Warnungen](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-1-touchdeck-uebersicht.jpg)
+
+| Angeheftete Stationen | Netze |
+| --- | --- |
+| ![Angeheftete Stationen mit Zügen da und unterwegs](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-2-touchdeck-stationen.jpg) | ![Netze mit freien und fahrenden Zügen](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-3-touchdeck-netze.jpg) |
+
+| Stationsfenster: Abschnitt „TouchDeck“ | UTL-Manager: Reiter „TouchDeck“ |
+| --- | --- |
+| ![UTL-Stationsfenster mit dem Abschnitt TouchDeck](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-4-stationsfenster.jpg) | ![UTL-Manager mit dem Reiter TouchDeck](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/utl-5-manager-reiter.jpg) |
 
 ## Gut zu wissen
 
