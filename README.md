@@ -58,6 +58,14 @@ Commands for the command field and `/touchdeck <command>` in the chat: `pause [o
 `speed <number|up|down>`, `save [name]`, `screenshot`, `research <name or #1..#3>`, `cancel`,
 `center`, `refresh`, `utl [tab]`.
 
+## In the TouchDeck editor
+
+Every button is made of normal TouchDeck actions – change them, copy them or build your own pages.
+
+| Button actions (key binding + “wait for the game's answer”) | The plugin “Factorio” in TouchDeck |
+| --- | --- |
+| ![TouchDeck editor with the button Speed selected](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/05-editor-aktionen.jpg) | ![Plugin card Factorio with its settings](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/06-editor-plugin.jpg) |
+
 ## UTLogistics (optional)
 
 With UTLogistics active, the mod reads its data through UTL's interface (read only, as the UTL wiki

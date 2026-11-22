@@ -58,6 +58,14 @@ Befehle für das Befehlsfeld und `/touchdeck <Befehl>` im Chat: `pause [an|aus]`
 `speed <Zahl|up|down>`, `save [Name]`, `screenshot`, `research <Name oder #1..#3>`, `cancel`,
 `center`, `refresh`, `utl [Reiter]`.
 
+## Im TouchDeck-Editor
+
+Jeder Button besteht aus normalen TouchDeck-Aktionen – ändern, kopieren oder eigene Seiten bauen.
+
+| Aktionen eines Buttons (Tastenkürzel + „Auf Antwort des Spiels warten“) | Das Plugin „Factorio“ in TouchDeck |
+| --- | --- |
+| ![TouchDeck-Editor mit ausgewähltem Button Tempo](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/05-editor-aktionen.jpg) | ![Plugin-Karte Factorio mit ihren Einstellungen](https://raw.githubusercontent.com/Marcel1853/TouchDeck_Bridge/main/docs/screenshots/06-editor-plugin.jpg) |
+
 ## UTLogistics (optional)
 
 Ist UTLogistics aktiv, liest der Mod dessen Daten über die UTL-Schnittstelle (nur lesend, wie im
